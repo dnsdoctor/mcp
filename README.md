@@ -33,7 +33,7 @@ verbatim.
   "mcpServers": {
     "dns-doctor": {
       "command": "npx",
-      "args": ["-y", "@dnsdoctor/mcp@1.23.0"]
+      "args": ["-y", "@dnsdoctor/mcp@1.23.3"]
     }
   }
 }

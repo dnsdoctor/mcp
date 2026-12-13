@@ -93,7 +93,7 @@ const ROUTES: Record<string, Route> = {
   list_my_domains: { kind: "query", path: "/api/v1/domains/mine" },
   // Start one record watch; its single email goes to the token's account.
   watch_record_change: { kind: "json", path: "/api/v1/change-watch" },
-  // Which candidate names are already registered (1-20, anonymous).
+  // Which candidate names are already registered (1-50, anonymous).
   check_domain_names: { kind: "json", path: "/api/tools/check-names" },
   // Record interest in the mailbox for agents (preview); nothing is created or sent.
   join_agent_mailbox_waitlist: { kind: "json", path: "/api/agent-mailbox/waitlist" },
