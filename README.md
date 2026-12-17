@@ -6,7 +6,7 @@ See why mail lands in spam, get the exact DNS record to fix it, and check the ch
 is live everywhere.
 
 DNS Doctor checks a domain's email setup (SPF, DKIM, DMARC), mail routing, DNS
-health, blacklists and domain/SSL expiry, and tells your AI assistant what is
+health (DNSSEC, MTA-STS, TLS-RPT), blacklists and domain/SSL expiry, and tells your AI assistant what is
 wrong in plain words. When a record needs fixing it returns the exact record to
 copy and paste. That record comes from a validating engine, never from a model
 guess, and nothing is ever changed in your DNS for you.
@@ -33,7 +33,7 @@ verbatim.
   "mcpServers": {
     "dns-doctor": {
       "command": "npx",
-      "args": ["-y", "@dnsdoctor/mcp@1.24.0"]
+      "args": ["-y", "@dnsdoctor/mcp@1.25.0"]
     }
   }
 }
