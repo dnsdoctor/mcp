@@ -62,7 +62,7 @@ describe("tools/list", () => {
   });
 
   it("exposes the thirty hosted tools", () => {
-    expect(listTools()).toHaveLength(30);
+    expect(listTools()).toHaveLength(33);
   });
 
   it("routes every fixture tool", () => {

@@ -24,7 +24,7 @@ Scanning and fixes are free: no account, no key, no card.
 ## Install
 
 This package runs on your machine and calls the public
-[DNS Doctor](https://dnsdoctor.dev) API. It has the same 30 tools as the hosted
+[DNS Doctor](https://dnsdoctor.dev) API. It has the same 33 tools as the hosted
 server and holds no diagnosis logic of its own: every record string is relayed
 verbatim.
 
@@ -33,7 +33,7 @@ verbatim.
   "mcpServers": {
     "dns-doctor": {
       "command": "npx",
-      "args": ["-y", "@dnsdoctor/mcp@1.25.0"]
+      "args": ["-y", "@dnsdoctor/mcp@1.26.0"]
     }
   }
 }
@@ -56,7 +56,9 @@ wires the hosted server and adds the skills.
 A scan is a snapshot. [Monitoring](https://dnsdoctor.dev/pricing) watches your
 domains every day, reads your DMARC reports, emails you when something breaks
 and tells you when it is safe to tighten DMARC. With an account, your assistant
-can also list your monitored domains, alerts and readiness.
+can also list your monitored domains, alerts, senders and readiness. This package carries
+an API token, which only reads: `mark_senders` and `close_alerts` answer that nothing was
+changed. An app you connect to the hosted server by signing in can do both, once you allow it.
 
 Add a token to use the account tools:
 
