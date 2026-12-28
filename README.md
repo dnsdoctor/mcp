@@ -48,6 +48,10 @@ If your client supports remote servers, the hosted one needs no install at all:
 { "mcpServers": { "dns-doctor": { "type": "http", "url": "https://dnsdoctor.dev/mcp" } } }
 ```
 
+In Kiro, one click adds the hosted server:
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=dns-doctor&config=%7B%22url%22%3A%22https%3A%2F%2Fdnsdoctor.dev%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 For Claude Code, the [DNS Doctor plugin](https://github.com/dnsdoctor/claude-plugin)
 wires the hosted server and adds the skills.
 
@@ -86,6 +90,12 @@ npm run build      # -> dist/index.js, the package's bin entrypoint
 pinned by a test on the server side: never hand-edit them, and never add a tool
 description to `src/`. Both ship in the npm tarball; without them the client has
 no tools and none of its safety guidance.
+
+## Privacy and support
+
+- [Privacy policy](https://dnsdoctor.dev/privacy) and [terms](https://dnsdoctor.dev/terms)
+- Help: hello@dnsdoctor.dev, or an issue in this repository
+- Security reports: hello@dnsdoctor.dev, not a public issue
 
 ## License
 
